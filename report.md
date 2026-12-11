@@ -8,7 +8,7 @@
 
 ## 2. Summary
 
-At 10:15 UTC a USB storage device (SanDisk Cruzer Fit) was connected to the system (F-005). Later, a deleted Eraser installer was observed on the user's Desktop\Download folder (F-006). Persistence was established when Eraser added an autorun entry under HKLM\Run (F-004). Eraser.exe was then executed twice, with the last run recorded at 15:13:30 (F-001). Shortly after, CCleaner64.exe ran twice, last seen at 15:15:50 (F-002). Finally, GoogleDriveSync.exe executed twice, last run at 15:21:31 (F-003).
+At 10:15 UTC a USB storage device (SanDisk Cruzer Fit) was connected (F-005). Later, a deleted Eraser installer was observed on the user's Desktop Download folder (F-006) and Eraser added an autorun entry for persistence (F-004). Eraser.exe was then executed twice, with the last run at 15:13 UTC (F-001). Shortly after, CCleaner64.exe ran twice (F-002), and finally GoogleDriveSync.exe executed twice at 15:21 UTC (F-003).
 
 ## 3. Findings
 
@@ -32,7 +32,7 @@ At 10:15 UTC a USB storage device (SanDisk Cruzer Fit) was connected to the syst
 
 ## 5. Conclusion and limits
 
-The artifacts demonstrate the introduction of a USB storage device, the presence and execution of Eraser (including a persistence mechanism), and the subsequent use of CCleaner and Google Drive sync tools. The evidence does not reveal the purpose of these tools, any data exfiltration, or the origin of the USB device. Further analysis should focus on the contents of the USB device, any files modified or deleted by Eraser, and network activity associated with Google Drive sync.
+The artifacts demonstrate the presence of a removable USB device, the installation and execution of Eraser with persistence, and the subsequent use of CCleaner and Google Drive sync tools on the system. The evidence does not reveal the purpose of these tools, any data exfiltration, or the origin of the USB device. Further analysis should focus on correlating network logs, examining additional user activity, and reviewing other artifacts to determine the broader context of these actions.
 
 ## Evidence integrity (added automatically)
 
