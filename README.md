@@ -5,6 +5,18 @@ A small Python AI agent that investigates a Windows case with **Eric Zimmerman t
 
 **Author: Yousef Ahmed Fawzy - 231001984**
 
+## Start here (for grading)
+| What | Where |
+|---|---|
+| Agent code | [`agent.py`](agent.py) (agent loop) and [`ez_tools.py`](ez_tools.py) (one function per EZ Tool, `save_finding`, `write_report`) |
+| 4 skills | [`skills/`](skills) - evidence-safety, program-execution, persistence-and-usb, report-writing |
+| Final report | [`report.md`](report.md) - 6 findings, each with its source (file + row) |
+| Findings with sources | [`findings.json`](findings.json) |
+| My manual test findings | [`MY_TEST_FINDINGS.md`](MY_TEST_FINDINGS.md) - the agent found all 4 |
+| Screenshots | [`screenshots/`](screenshots/screenshots) |
+
+The `.bat` files are optional Windows shortcuts. No API keys are stored in this repository.
+
 ## Dataset
 **NIST CFReDS - Data Leakage Case** (Windows 7 PC image)
 - Case page: https://cfreds-archive.nist.gov/data_leakage_case/data-leakage-case.html
