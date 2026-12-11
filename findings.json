@@ -1,0 +1,68 @@
+[
+  {
+    "id": "F-001",
+    "title": "Eraser execution",
+    "description": "Eraser.exe executed twice, last run 2015-03-25 15:13:30. Prefetch shows execution; MFT shows installer copy on Desktop (user folder) and program files.",
+    "category": "program-execution",
+    "tool": "PECmd",
+    "source_file": "output/pecmd/pecmd.csv",
+    "source_row": 25,
+    "artifact_time": "2015-03-25 15:13:30",
+    "saved_at": "2026-12-11T01:18:35+00:00"
+  },
+  {
+    "id": "F-002",
+    "title": "CCleaner execution",
+    "description": "CCleaner64.exe ran twice, last run 2015-03-25 15:15:50. Potential anti-forensic tool.",
+    "category": "program-execution",
+    "tool": "PECmd",
+    "source_file": "output/pecmd/pecmd.csv",
+    "source_row": 6,
+    "artifact_time": "2015-03-25 15:15:50",
+    "saved_at": "2026-12-11T01:19:05+00:00"
+  },
+  {
+    "id": "F-003",
+    "title": "Google Drive sync execution",
+    "description": "GoogleDriveSync.exe ran twice, last run 2015-03-25 15:21:31. MFT shows file in user's AppData folder, indicating user-level execution.",
+    "category": "program-execution",
+    "tool": "PECmd",
+    "source_file": "output/pecmd/pecmd.csv",
+    "source_row": 26,
+    "artifact_time": "2015-03-25 15:21:31",
+    "saved_at": "2026-12-11T01:20:41+00:00"
+  },
+  {
+    "id": "F-004",
+    "title": "Eraser autorun persistence",
+    "description": "Eraser added to HKLM\\Run for persistence via autorun entry.",
+    "category": "persistence",
+    "tool": "RECmd",
+    "source_file": "output/recmd/recmd.csv",
+    "source_row": 466,
+    "artifact_time": "2015-03-25 14:57:31.8334055",
+    "saved_at": "2026-12-11T01:22:26+00:00"
+  },
+  {
+    "id": "F-005",
+    "title": "USB storage device connection",
+    "description": "USB storage device detected: SerialNumber 4C530012450531101593 (SanDisk Cruzer Fit) recorded in registry at 2015-03-25 10:15:19.6800425.",
+    "category": "usb",
+    "tool": "RECmd",
+    "source_file": "output/recmd/recmd.csv",
+    "source_row": 1682,
+    "artifact_time": "2015-03-25 10:15:19.6800425",
+    "saved_at": "2026-12-11T01:22:58+00:00"
+  },
+  {
+    "id": "F-006",
+    "title": "Deleted Eraser installer in user folder",
+    "description": "Eraser installer executable found in user informant's Desktop\\Download folder, marked as deleted (InUse=False).",
+    "category": "file-system",
+    "tool": "MFTECmd",
+    "source_file": "output/mftecmd/mft.csv",
+    "source_row": 98788,
+    "artifact_time": "2015-03-25 14:47:40.1253055",
+    "saved_at": "2026-12-11T06:30:10+00:00"
+  }
+]

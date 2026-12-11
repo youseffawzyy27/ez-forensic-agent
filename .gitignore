@@ -1,0 +1,7 @@
+.env
+venv/
+evidence/
+output/
+ez_tools/
+__pycache__/
+*.E0*
