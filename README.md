@@ -3,7 +3,9 @@
 A small Python AI agent that investigates a Windows case with **Eric Zimmerman tools**
 (PECmd, MFTECmd, RECmd), saves each finding with its source in `findings.json`, and writes `report.md`.
 
-**Author: Yousef Ahmed Fawzy - 231001984**
+**Authors:
+        Yousef Ahmed Fawzy - 231001984,
+            Kareem Alshaer - 231012043**
 
 ## Start here (for grading)
 | What | Where |
